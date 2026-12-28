@@ -17,6 +17,13 @@ enthält und verteilt keine Wappen.
 
 Cardfold laden: [Releases](https://github.com/physikalis/cardfold/releases) · im Browser ansehen: [Cardfold-Leser](https://physikalis.github.io/cardfold-reader/)
 
+## Hinweis für Änderungen
+
+Die Seite liegt unter derselben Adresse (physikalis.github.io) wie der Cardfold-Leser und teilt sich mit ihm den
+Speicher im Browser. Deshalb erlaubt eine Content-Security-Policy im Kopf von `index.html` nur genau dieses eine
+Skript. Nach jeder Änderung am Skript muss die Prüfsumme `sha256-…` dort neu berechnet werden, sonst läuft die
+Seite nicht. Die Regel darf nicht gelockert oder entfernt werden.
+
 ## English
 
 Creates single-colour national coats of arms from files on Wikimedia Commons and saves the selected countries as
